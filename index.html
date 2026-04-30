@@ -1,0 +1,584 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>WD2 Agency</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <header class="topbar grid-skin" id="top">
+    <a class="brand" href="#top" aria-label="WD2 home">
+      <img src="./public/assets/logo-cropped.png" alt="WD2" />
+    </a>
+    <button class="menu-button" id="menu-toggle" type="button" aria-label="Open menu">
+      <span class="menu-btn-plus">
+        <img src="./public/assets/icon-plus.svg" alt="" aria-hidden="true" class="menu-btn-plus-img" />
+      </span>
+      <span class="menu-btn-label">
+        <span class="menu-text-open">
+          <span class="menu-btn-char" style="--i:0"><span class="menu-btn-top">M</span><span class="menu-btn-bot">M</span></span><span class="menu-btn-char" style="--i:1"><span class="menu-btn-top">E</span><span class="menu-btn-bot">E</span></span><span class="menu-btn-char" style="--i:2"><span class="menu-btn-top">N</span><span class="menu-btn-bot">N</span></span><span class="menu-btn-char" style="--i:3"><span class="menu-btn-top">U</span><span class="menu-btn-bot">U</span></span>
+        </span>
+        <span class="menu-text-close">
+          <span class="menu-btn-char" style="--i:0"><span class="menu-btn-top">C</span><span class="menu-btn-bot">C</span></span><span class="menu-btn-char" style="--i:1"><span class="menu-btn-top">L</span><span class="menu-btn-bot">L</span></span><span class="menu-btn-char" style="--i:2"><span class="menu-btn-top">O</span><span class="menu-btn-bot">O</span></span><span class="menu-btn-char" style="--i:3"><span class="menu-btn-top">S</span><span class="menu-btn-bot">S</span></span><span class="menu-btn-char" style="--i:4"><span class="menu-btn-top">E</span><span class="menu-btn-bot">E</span></span>
+        </span>
+      </span>
+    </button>
+    <div class="top-actions" aria-label="Quick actions">
+      <p>
+        A 30 MINUTE CALL TO CLARIFY YOUR<br />
+        NEXT STEPS , <strong>ZERO OBLIGATION</strong>
+      </p>
+      <a class="profile-dot" href="#contact" aria-label="Contact WD2">
+        <img src="./public/assets/user-icon.png" alt="" />
+      </a>
+      <a class="plus-dot" href="#contact" aria-label="Start a project">+</a>
+    </div>
+  </header>
+
+  <!-- ── Full-Screen Menu Overlay ───────────────────────────── -->
+  <div class="nav-overlay" id="nav-overlay" aria-hidden="true" role="dialog" aria-label="Site navigation">
+    <div class="nav-overlay-inner">
+      <div class="nav-overlay-content">
+        <!-- Logo -->
+        <div class="nav-brand-effica">
+          <img src="./public/assets/logo-cropped.png" alt="WD2 Logo" />
+        </div>
+
+        <!-- Links -->
+        <nav class="nav-links-effica" aria-label="Main navigation">
+          <a href="#top" class="nav-link" id="nav-home">HOME</a>
+          <a href="#about" class="nav-link" id="nav-about">ABOUT</a>
+          <a href="#services" class="nav-link" id="nav-services">SERVICES</a>
+          <a href="#pricing" class="nav-link" id="nav-pricing">PRICING</a>
+          <a href="#contact" class="nav-link" id="nav-contact">CONTACT</a>
+          <a href="./terms.html" class="nav-link" id="nav-terms">TERMS</a>
+          <a href="./privacy.html" class="nav-link" id="nav-privacy">PRIVACY</a>
+        </nav>
+
+        <!-- Email -->
+        <div class="nav-email-effica">
+          <a href="mailto:wd2.agency@gmail.com">WD2.AGENCY@GMAIL.COM</a>
+        </div>
+
+        <!-- Socials -->
+        <div class="nav-social-effica">
+          <a href="https://www.instagram.com/__wd2__/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <a href="https://x.com/Wd2Agency" target="_blank" rel="noopener noreferrer" aria-label="X (Twitter)">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.737-8.835L1.254 2.25H8.08l4.259 5.626zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- ── End Menu Overlay ──────────────────────────────────── -->
+
+  <main>
+    <section class="hero grid-skin section-light" aria-labelledby="hero-title">
+      <div class="wrap hero-wrap">
+        <div class="hero-copy">
+          <h1 id="hero-title">
+            A CLEAR WD2 PLAN
+            <span>FOR YOUR BUSSINESS</span>
+          </h1>
+        </div>
+        <p class="hero-note">
+          <span class="hero-note-main">We help businesses apply AI where it actually<br />matters</span>
+          <span class="hero-note-accent">&mdash; without the noise.</span>
+        </p>
+        <div class="hero-actions">
+          <a class="pill pill-dark" href="./assessment.html">SCHEDULE A FREE ASSESSMENT</a>
+          <a class="pill pill-light" href="#process">SEE HOW IT WORKS</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="intro section-dark grid-skin dark-lines" id="about" aria-labelledby="about-title">
+      <div class="wrap intro-grid">
+        <article class="work-card">
+          <span class="section-kicker">+ HOW WE WORK</span>
+          <h2>WE BUILD DIGITAL SYSTEMS THAT HELP BUSINESSES LOOK PROFESSIONAL AND OPERATE BETTER</h2>
+          <img src="./public/assets/dashboard-laptop.png" alt="Dark dashboard on a laptop" />
+          <p>Websites that work quietly, help your business, and grow with you.</p>
+        </article>
+
+        <div class="intro-statement">
+          <span class="section-kicker">+ 01 WHO WE ARE</span>
+          <h2 id="about-title" class="highlight-text">
+            We are a hands-on web and app development team focused on building modern,
+            high-performance digital platforms. From business websites to full e-commerce
+            systems and mobile applications, we help brands move from a weak or outdated online
+            presence to something fast, functional, and built for real use.
+          </h2>
+          <div class="signature">
+            <img src="./public/assets/shreyash-headshot.png" alt="Shreyash Bane" class="circle-profile" />
+            <span>SHREYASH<br />FOUNDER</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section-dark grid-skin dark-lines" id="services" aria-labelledby="services-title">
+      <div class="wrap services-head">
+        <div>
+          <span class="section-kicker">+ 02 SERVICES</span>
+          <h2 id="services-title">TURNING IDEAS INTO FAST, <span style="color: white">FUNCTIONAL DIGITAL PRODUCTS</span>
+          </h2>
+        </div>
+        <div class="services-copy">
+          <p>
+            We build websites and applications designed to improve how your business operates
+            and interacts with customers.
+          </p>
+          <p>
+            From simple business websites to full e-commerce systems and mobile apps, every
+            solution is built to be fast, easy to use, and ready for real-world usage.
+          </p>
+          <a class="pill pill-light roll-btn" href="./about-us.html"><span class="roll-label"><span class="roll-char"
+                style="--i:0"><span class="roll-top">A</span><span class="roll-bot">A</span></span><span
+                class="roll-char" style="--i:1"><span class="roll-top">B</span><span
+                  class="roll-bot">B</span></span><span class="roll-char" style="--i:2"><span
+                  class="roll-top">O</span><span class="roll-bot">O</span></span><span class="roll-char"
+                style="--i:3"><span class="roll-top">U</span><span class="roll-bot">U</span></span><span
+                class="roll-char" style="--i:4"><span class="roll-top">T</span><span
+                  class="roll-bot">T</span></span><span class="roll-char roll-space" style="--i:5"><span
+                  class="roll-top">&nbsp;</span><span class="roll-bot">&nbsp;</span></span><span class="roll-char"
+                style="--i:6"><span class="roll-top">U</span><span class="roll-bot">U</span></span><span
+                class="roll-char" style="--i:7"><span class="roll-top">S</span><span
+                  class="roll-bot">S</span></span></span></a>
+          <div class="mini-logo">
+            <img src="./public/assets/logo.png" alt="" />
+            <strong>WD2</strong>
+          </div>
+        </div>
+      </div>
+
+      <div class="service-list wrap" aria-label="Service list">
+        <article class="service-row">
+          <span>/01</span>
+          <h3>BUSINESS WEBSITES</h3>
+          <img src="./public/assets/business-websites.png" alt="Business website design mockup" />
+          <p>We create clean, modern websites that build trust and make it easy for customers to understand and contact
+            your business.</p>
+        </article>
+        <article class="service-row">
+          <span>/02</span>
+          <h3>E-COMMERCE<br />SYSTEMS</h3>
+          <img src="./public/assets/ecommerce-laptop.png" alt="E-commerce system on laptop" />
+          <p>Complete online stores with product listings, payments, and order management, built to run smooth.</p>
+        </article>
+        <article class="service-row">
+          <span>/03</span>
+          <h3>MOBILE APPLICATIONS</h3>
+          <img src="./public/assets/mobile-apps.png" alt="Mobile app interface screens" />
+          <p>Performance apps designed for smooth experience, scalability, and real customer use.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="why section-light grid-skin" aria-labelledby="why-title">
+      <div class="wrap why-grid">
+        <div>
+          <span class="section-kicker">+ 03 WHY US?</span>
+          <h2 id="why-title">
+            WHY<br />
+            <span>COMPANIES</span><br />
+            CHOOSE<br />
+            <span>WD2®</span>
+          </h2>
+        </div>
+        <div class="advantage-panel">
+          <img src="./public/assets/logo.png" alt="" />
+          <h3>OUR ADVANTAGES INCLUDE:</h3>
+          <ul>
+            <li><span>01</span> Website interface that looks professional and makes your business instantly more
+              credible.</li>
+            <li><span>02</span> Your website or app is built to load quickly, run smoothly, across all devices.</li>
+            <li><span>03</span> You get a minimal but solid setup so your business can be managed smoothly.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="wrap device-grid">
+        <div class="device-copy">
+          <span class="section-kicker">+ REAL-TIME AI CONTROL</span>
+          <h2>CONTROL YOUR BUSINESS FROM ANY DEVICE</h2>
+          <p>From product updates to customer inquiries, your platform is built to give you full control — without
+            complexity.</p>
+        </div>
+        <div class="phone-wrap">
+          <img class="phone-img" src="./public/assets/phone-control.png" alt="Phone in hand with blank screen" />
+        </div>
+      </div>
+    </section>
+
+    <section class="process section-light grid-skin" id="process" aria-labelledby="process-title">
+      <div class="wrap process-grid">
+        <div>
+          <span class="section-kicker">+ 04 HOW WE DO IT</span>
+          <h2 id="process-title">THE FAST TRACK TO BUILDING A HIGH-PERFORMANCE DIGITAL PLATFORM</h2>
+          <a class="line-cta" href="./assessment.html">START YOUR JOURNEY <span>›</span></a>
+        </div>
+        <div class="steps-grid">
+          <article>
+            <strong>/01</strong>
+            <p>We quickly understand what your business actually needs.</p>
+          </article>
+          <article>
+            <strong>/02</strong>
+            <p>We define your structure and core everything will function before building.</p>
+          </article>
+          <article>
+            <strong>/03</strong>
+            <p>We create a committed digital build that feels functional and modern.</p>
+          </article>
+          <article>
+            <strong>/04</strong>
+            <p>We deploy your platform and guide you after launch for smooth operation.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="team section-light grid-skin" id="team" aria-labelledby="team-title">
+      <div class="wrap team-top">
+        <div>
+          <span class="section-kicker">+ 05 WHO WE ARE</span>
+          <h2 id="team-title">THE<br />TEAM</h2>
+        </div>
+        <article class="member">
+          <img src="./public/assets/burjeet-headshot.png" alt="Gurjeet Singh Matharu" />
+          <h3>GURJEET SINGH MATHARU</h3>
+          <p>DEVELOPER</p>
+        </article>
+        <article class="member">
+          <img src="./public/assets/shreyash-headshot.png" alt="Shreyash Bane" />
+          <h3>SHREYASH BANE</h3>
+          <p>DESIGNER</p>
+        </article>
+      </div>
+
+      <div class="wrap team-statement">
+        <h2>NO SALESPEOPLE. NO BOTS. YOU’LL SPEAK DIRECTLY WITH US.</h2>
+        <a class="line-cta" href="./assessment.html">START YOUR PROJECT <span>›</span></a>
+      </div>
+
+      <div class="wrap why-us">
+        <span class="section-kicker">+ 06 WHY US?</span>
+        <h2>WHY US</h2>
+        <div class="why-us-grid">
+          <article>
+            <span>The team.</span>
+            <p>The team.</p>
+          </article>
+          <article>
+            <span>No Templates. No Shortcuts.</span>
+            <p>Every project is built with purpose, not copied layouts.</p>
+          </article>
+          <article>
+            <span>Clarity Over Complexity.</span>
+            <p>We avoid overengineering and focus on what actually works.</p>
+          </article>
+          <article>
+            <span>End-to-End Handling.</span>
+            <p>From idea to launch, everything is managed in one place.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="pricing section-dark" id="pricing" aria-labelledby="pricing-title">
+      <div class="pricing-bg" aria-hidden="true">
+        <img src="./public/assets/gradient-1.png" alt="" />
+      </div>
+      <div class="wrap pricing-wrap">
+        <h2 id="pricing-title">PRICING.</h2>
+        <p>You only pay for what you need<br />— after we show you the plan.</p>
+        <div class="price-grid">
+          <article>
+            <h3>BASIC</h3>
+            <strong>₹8000</strong>
+            <ul>
+              <li>FUNCTIONAL WEBSITE</li>
+              <li>CONTENT UPLOAD</li>
+              <li>HOSTING SETUP</li>
+              <li>SOCIAL MEDIA ICON</li>
+              <li>NUMBER OF PAGES 3</li>
+              <li>NUMBER OF PRODUCTS 8</li>
+              <li>REVISION RATE 1</li>
+            </ul>
+            <a class="price-btn" href="./assessment.html">GET BASIC PLAN</a>
+          </article>
+          <article>
+            <h3>STANDARD</h3>
+            <strong>₹18000</strong>
+            <ul>
+              <li>FUNCTIONAL WEBSITE</li>
+              <li>CONTENT UPLOAD</li>
+              <li>E-COMMERCE FUNCTIONALITY</li>
+              <li>HOSTING SETUP</li>
+              <li>PAYMENT INTEGRATIONS</li>
+              <li>SOCIAL MEDIA ICON</li>
+              <li>OTP IN FORM</li>
+              <li>AUTO RESPONDER INTEGRATION</li>
+              <li>NUMBER OF PAGES 7</li>
+              <li>NUMBER OF PRODUCTS 16</li>
+              <li>REVISION RATE UNLIMITED</li>
+            </ul>
+            <a class="price-btn" href="./assessment.html">GET STANDARD PLAN</a>
+          </article>
+          <article>
+            <h3>PREMIUM</h3>
+            <strong>₹30000</strong>
+            <ul>
+              <li>FUNCTIONAL WEBSITE</li>
+              <li>CONTENT UPLOAD</li>
+              <li>E-COMMERCE FUNCTIONALITY</li>
+              <li>HOSTING SETUP</li>
+              <li>SPEED OPTIMIZATION</li>
+              <li>PAYMENT INTEGRATIONS</li>
+              <li>SOCIAL MEDIA ICON</li>
+              <li>OTP IN FORM</li>
+              <li>AUTO RESPONDER INTEGRATION</li>
+              <li>NUMBER OF PAGES 10</li>
+              <li>NUMBER OF PRODUCTS 24</li>
+              <li>REVISION RATE UNLIMITED</li>
+            </ul>
+            <a class="price-btn" href="./assessment.html">GET PREMIUM PLAN</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="belief section-light grid-skin" aria-labelledby="belief-title">
+      <div class="wrap belief-grid">
+        <figure>
+          <img src="./public/assets/gurjeet-belief.png" alt="Gurjeet Singh" />
+          <figcaption>GURJEET SINGH</figcaption>
+        </figure>
+        <div>
+          <span class="section-kicker">+ 07 WHAT WE BELIEVE</span>
+          <h2 id="belief-title" class="highlight-text">
+            WE DIDN’T BUILD THIS COMPANY TO CHASE TRENDS. WE BUILT IT TO SOLVE REAL
+            PROBLEMS — CLEARLY, QUIETLY, AND WITHOUT WASTING YOUR TIME.
+          </h2>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq section-light grid-skin" id="faq" aria-labelledby="faq-title">
+      <div class="wrap faq-grid">
+        <span class="section-kicker">+ 08 HELP & INFO</span>
+        <h2 id="faq-title">FAQ</h2>
+        <div class="faq-list">
+          <details open>
+            <summary><span>01</span> How far in advance should I book?</summary>
+            <p>
+              NO. OUR PROCESS IS BUILT FOR BUSINESS OWNERS AND TEAMS WHO HAVE NO
+              TECHNICAL BACKGROUND. WE EXPLAIN EVERY STEP IN PLAIN LANGUAGE AND HANDLE ALL
+              TECHNICAL SETUP AND INTEGRATIONS FOR YOU.
+            </p>
+          </details>
+          <details>
+            <summary><span>02</span> How much does the service cost, and what is included?</summary>
+            <p>Every plan is priced by scope. We show the full setup before you approve it.</p>
+          </details>
+          <details>
+            <summary><span>03</span> What if I don’t have a technical team or any technical knowledge?</summary>
+            <p>That is exactly what we handle. You get a direct explanation and a managed build.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section-light grid-skin" id="contact" aria-labelledby="contact-title">
+      <div class="wrap contact-grid">
+        <span class="section-kicker">● CONTACT US DIRECTLY</span>
+        <div class="contact-left">
+          <h2>STILL UNSURE?</h2>
+          <a class="line-cta" href="./assessment.html">ASK A QUESTION <span>›</span></a>
+        </div>
+        <aside class="contact-note">
+          <h3>My role is to make sure every client feels supported from day one.</h3>
+          <div class="contact-profile">
+            <img src="./public/assets/shreyash-headshot.png" alt="Shreyash Bane" class="circle-profile" />
+            <div class="contact-profile-info">
+              <p>SHREYASH BANE</p>
+              <span>DESIGNER</span>
+            </div>
+          </div>
+        </aside>
+      </div>
+
+      <div class="wrap form-grid-new">
+        <!-- Col 1 -->
+        <div class="fg-col-1">
+          <span class="section-kicker">● 09 READY TO START?</span>
+        </div>
+        
+        <!-- Headers -->
+        <h2 class="fg-main-title">GET IN TOUCH</h2>
+        
+        <!-- Top Nav in Col 4 -->
+        <nav class="fg-nav">
+          <a href="#top">HOME</a>
+          <a href="#about">ABOUT</a>
+          <a href="#contact">CONTACT</a>
+        </nav>
+
+        <!-- Under title, left side (Col 2) -->
+        <div class="fg-desc-wrap">
+          <p class="fg-desc">Whether you have questions or just want<br />to explore options, we're here.</p>
+        </div>
+
+        <!-- Inputs and Submit (all in Row 3) -->
+        <form class="fg-form">
+          <div class="fg-input-wrap-name">
+            <label class="fg-label">NAME</label>
+            <div class="fg-input-box">
+              <input type="text" class="fg-input" placeholder="YOUR NAME" />
+            </div>
+          </div>
+
+          <div class="fg-input-wrap-email">
+            <label class="fg-label">EMAIL ADDRESS</label>
+            <div class="fg-input-box">
+              <input type="email" class="fg-input" placeholder="EMAIL@ADDRESS.COM" />
+            </div>
+          </div>
+
+          <!-- Submit Area in Col 4 -->
+          <div class="fg-submit-area">
+            <a href="assessment.html" class="fg-submit-btn">
+              LET'S TALK <span class="arrow">›</span>
+            </a>
+            <div class="fg-line"></div>
+            <div class="fg-footer">
+              <p class="fg-terms">BY SUBMITTING, YOU<br/>AGREE TO OUR <a href="terms.html"><strong>TERMS</strong></a><br/>AND <a href="privacy.html"><strong>PRIVACY POLICY</strong></a>.</p>
+              <p class="fg-location">WE ARE<br/>BASED IN<br/><strong>MUMBAI</strong></p>
+            </div>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-gradient-blur" aria-hidden="true"></div>
+    <div class="wrap footer-main">
+      <a class="mini-logo" href="#top">
+        <img src="./public/assets/logo.png" alt="" />
+        <strong>WD2</strong>
+      </a>
+      <a href="mailto:wd2.agency@gmail.com">WD2.AGENCY@GMAIL.COM</a>
+      <span><a href="https://x.com/Wd2Agency" target="_blank" rel="noopener noreferrer">X</a>&nbsp;&nbsp;&nbsp;<a href="https://www.instagram.com/__wd2__?igsh=MjNobms3ejF4Mnk2" target="_blank" rel="noopener noreferrer">IG</a></span>
+      <a href="#top">BACK TO TOP</a>
+    </div>
+    <div class="footer-black">
+      <a href="#">POLICY</a>
+      <p>© 2025 WD2®. ALL RIGHTS RESERVED.</p>
+    </div>
+  </footer>
+  <script>
+    (function () {
+      // ── Natural scroll for right-side nav actions (matches Effica) ──
+      // The right-side elements (.top-actions) are positioned absolutely,
+      // so they naturally scroll away with the page. No JS required.
+
+      // ── Invert nav color when over dark sections ──
+      const darkSections = document.querySelectorAll('.section-dark');
+      if (darkSections.length) {
+        const observer = new IntersectionObserver(function (entries) {
+          // Check if any dark section is currently intersecting the top nav area
+          const anyDarkVisible = Array.from(darkSections).some(function (section) {
+            const rect = section.getBoundingClientRect();
+            // Dark section overlaps with the top 92px nav area
+            return rect.top < 92 && rect.bottom > 0;
+          });
+          document.body.classList.toggle('nav-inverted', anyDarkVisible);
+        }, {
+          threshold: [0, 0.01, 0.1, 0.5, 0.9, 1],
+          rootMargin: '0px 0px -90% 0px'
+        });
+
+        darkSections.forEach(function (s) { observer.observe(s); });
+
+        // Also update on scroll for precision
+        window.addEventListener('scroll', function () {
+          const anyDarkVisible = Array.from(darkSections).some(function (section) {
+            const rect = section.getBoundingClientRect();
+            return rect.top < 92 && rect.bottom > 0;
+          });
+          document.body.classList.toggle('nav-inverted', anyDarkVisible);
+        }, { passive: true });
+      }
+      // ── Price scramble and fade animation ──
+      const priceGrid = document.querySelector('.price-grid');
+      const priceElements = document.querySelectorAll('.price-grid article strong');
+      
+      if (priceGrid && priceElements.length) {
+        // Store original values once
+        priceElements.forEach(el => {
+          if (!el.dataset.value) el.dataset.value = el.innerText;
+        });
+
+        const scramblePrice = (el) => {
+          const finalValue = el.dataset.value;
+          const chars = '0123456789';
+          let iterations = 0;
+          const maxIterations = 15;
+          if (el._scrambleInterval) clearInterval(el._scrambleInterval);
+          el._scrambleInterval = setInterval(() => {
+            el.innerText = finalValue.split('').map((char, index) => {
+              if (index === 0) return '₹';
+              if (iterations > maxIterations) return finalValue[index];
+              return chars[Math.floor(Math.random() * chars.length)];
+            }).join('');
+            if (iterations > maxIterations) clearInterval(el._scrambleInterval);
+            iterations++;
+          }, 40);
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              priceGrid.classList.add('visible');
+              priceElements.forEach(el => scramblePrice(el));
+            } else {
+              priceGrid.classList.remove('visible');
+            }
+          });
+        }, { threshold: 0.1 });
+
+        observer.observe(priceGrid);
+      }
+
+      // ── FAQ Exclusive Accordion ──
+      const faqDetails = document.querySelectorAll('.faq-list details');
+      faqDetails.forEach(targetDetail => {
+        targetDetail.addEventListener('toggle', (e) => {
+          if (targetDetail.open) {
+            faqDetails.forEach(detail => {
+              if (detail !== targetDetail) {
+                detail.open = false;
+              }
+            });
+          }
+        });
+      });
+    })();
+  </script>
+  <script src="./script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+1. COLOR SYSTEM (Lock this—no random colors)
+Background: #f4f5f3 (clean, minimal, premium feel)
+Primary Text (Headings): #0f0e0e (strong contrast, bold look)
+Secondary Text: #a6a6a6 (subtle, readable)
+
+2. TYPOGRAPHY SYSTEM
+Headings: Archivo Black
+Use for: Hero, section titles
+Style: BIG, bold, tight spacing
+Body Text: Dosis
+Use for: paragraphs, descriptions
+Style: clean, spaced, readable
+
+👉 Rule:
+
+Headings = impact
+Body = clarity
